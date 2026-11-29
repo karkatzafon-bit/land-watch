@@ -1,5 +1,19 @@
 [
  {
+  "id": "1ae807148f2ab970",
+  "ts": 1795994824,
+  "source": "facebook",
+  "kind": "fb_post",
+  "title": "פוסט של ‏‎Maayan Ma‎‏",
+  "link": "https://www.facebook.com/nd/?aref=1795982811620041&medium=email&mid=6616f8bec5ff7G5af41325b406G6616fd58262c9G79&bcode=2.1795982818.Ab4omZ7EDGwqIHQculEJ54FFu7k&n_m=karka.tzafon%40gmail.com&n_sg=Q6bPBANeKnBiFoxmjsOyVQGSpwD_ivoMhjlW0gE3bwAKQWYMBQ&lloc=f_logo_in_email&rms=v2&irms=1&lfes=0",
+  "price": null,
+  "size_dunam": null,
+  "land_type": "unknown",
+  "urgent": false,
+  "passed": false,
+  "reason": "לא רלוונטי לאזור"
+ },
+ {
   "id": "00bdd1ad6d6e21d6",
   "ts": 1795738460,
   "source": "yad2",
