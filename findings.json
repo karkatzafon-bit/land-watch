@@ -1,5 +1,33 @@
 [
  {
+  "id": "fd7ce6d2d012910d",
+  "ts": 1796188140,
+  "source": "web",
+  "kind": "listing",
+  "title": "רובע חדש מתוכנן  בגליל  – עם אלפי דירות ותעסוקה - מעריב",
+  "link": "https://www.maariv.co.il/economy/realestate/article-1394147",
+  "price": null,
+  "size_dunam": null,
+  "land_type": "unknown",
+  "urgent": false,
+  "passed": false,
+  "reason": "מחוץ לאזורים"
+ },
+ {
+  "id": "5098e62cba987c5c",
+  "ts": 1796188140,
+  "source": "web",
+  "kind": "listing",
+  "title": "נהריה נערכת לשיווק שבעה  מגרשים  ברובע GALIL 360 עם כ-50 אלף מ״ר לתעסוקה ו-342 דירות - בלינקר",
+  "link": "https://blinker.co.il/%D7%92%D7%9C%D7%99%D7%9C-%D7%9E%D7%A2%D7%A8%D7%91%D7%99/%D7%97%D7%93%D7%A9%D7%95%D7%AA-%D7%92%D7%9C%D7%99%D7%9C-%D7%9E%D7%A2%D7%A8%D7%91%D7%99/%D7%A0%D7%94%D7%A8%D7%99%D7%94-%D7%A0%D7%A2%D7%A8%D7%9B%D7%AA-%D7%9C%D7%A9%D7%99%D7%95%D7%95%D7%A7-%D7%A9%D7%91%D7%A2%D7%94-%D7%9E%D7%92%D7%A8%D7%A9%D7%99%D7%9D-%D7%91%D7%A8%D7%95%D7%91%D7%A2-galil-36/512318/",
+  "price": 50000.0,
+  "size_dunam": 50.22,
+  "land_type": "unknown",
+  "urgent": true,
+  "passed": false,
+  "reason": "מחוץ לאזורים"
+ },
+ {
   "id": "1ae807148f2ab970",
   "ts": 1795994824,
   "source": "facebook",
