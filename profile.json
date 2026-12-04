@@ -1,17 +1,6 @@
 {
-  "keep_if_no_price": true,
-  "urgent_below": 450000,
   "max_messages_per_run": 25,
-  "size_min_dunam": 0,
-  "land_type": "all",
-  "size_max_dunam": 0,
-  "sources": {
-    "facebook": true,
-    "alerts": true,
-    "yad2": true
-  },
-  "_land_type_options": "all | build_only",
-  "_comment": "מקור האמת לסינון. נערך מהאתר ומשפיע על הסקריפטים, הטלגרם והאתר.",
+  "keep_if_no_price": true,
   "keywords": [
     "מגרש",
     "מגרשים",
@@ -24,6 +13,15 @@
     "מגרשי בנייה",
     "דונם"
   ],
+  "urgent_below": 450000,
+  "land_type": "all",
+  "size_max_dunam": 0,
+  "sources": {
+    "facebook": true,
+    "yad2": true,
+    "alerts": true
+  },
+  "_comment": "מקור האמת לסינון. נערך מהאתר ומשפיע על הסקריפטים, הטלגרם והאתר.",
   "areas": [
     "יסוד המעלה",
     "משמר הירדן",
@@ -53,5 +51,7 @@
     "https://www.google.com/alerts/feeds/14392135715118895985/17854019015484452617",
     "https://www.google.com/alerts/feeds/14392135715118895985/3817240065899836920"
   ],
-  "max_price": 0
+  "_land_type_options": "all | build_only",
+  "max_price": 0,
+  "size_min_dunam": 0
 }
