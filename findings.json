@@ -1,5 +1,19 @@
 [
  {
+  "id": "4c0283fa931e5d1d",
+  "ts": 1796961570,
+  "source": "facebook",
+  "kind": "fb_post",
+  "title": "שינויים בהודעות בהמתנה ובצ'אטים ב-Marketplace",
+  "link": "https://www.facebook.com/n/?aref=1796923322139662&medium=email&mid=6624a86b8013cG5af41325b406G6624ad04e040eG12333&n_m=karka.tzafon%40gmail.com&n_sg=Q6bPBAPhWeH1ncAAMiBn2l80gWBzDEy7jeTanhHLfo5Mu8SwLw&rms=v2&irms=1&lfes=0",
+  "price": null,
+  "size_dunam": null,
+  "land_type": "unknown",
+  "urgent": false,
+  "passed": false,
+  "reason": "לא רלוונטי לאזור"
+ },
+ {
   "id": "83b5b56ff5d9149d",
   "ts": 1796688490,
   "source": "yad2",
