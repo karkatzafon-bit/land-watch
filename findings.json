@@ -1,5 +1,47 @@
 [
  {
+  "id": "2160cca0bba4a773",
+  "ts": 1797303459,
+  "source": "web",
+  "kind": "listing",
+  "title": "10  מגרשים  לבנייה עצמית בכפר ורדים: רמ״י פרסמה מכרז במסלול הגרלה - מרכז הנדל\"ן",
+  "link": "https://www.nadlancenter.co.il/article/16096",
+  "price": null,
+  "size_dunam": null,
+  "land_type": "unknown",
+  "urgent": false,
+  "passed": false,
+  "reason": "מחוץ לאזורים"
+ },
+ {
+  "id": "e59b3ae794de1f17",
+  "ts": 1797303459,
+  "source": "web",
+  "kind": "listing",
+  "title": "10  מגרשים  לבנייה עצמית בכפר ורדים: ההגרלה נפתחה, וזה המועד האחרון - כיף",
+  "link": "https://keif.co.il/kfar-vradim-self-build-plots-lottery-tender-2027/",
+  "price": null,
+  "size_dunam": null,
+  "land_type": "unknown",
+  "urgent": false,
+  "passed": false,
+  "reason": "מחוץ לאזורים"
+ },
+ {
+  "id": "82782f172600042b",
+  "ts": 1797303459,
+  "source": "web",
+  "kind": "listing",
+  "title": "נהריה: נערכים לשיווק 7  מגרשים  ברובע GALIL 360 עם כ-50 אלף מ״ר לתעסוקה ו-342 דירות",
+  "link": "https://www.nahariya.muni.il/articles/item/823/",
+  "price": 50000.0,
+  "size_dunam": 600.0,
+  "land_type": "unknown",
+  "urgent": true,
+  "passed": false,
+  "reason": "מחוץ לאזורים"
+ },
+ {
   "id": "4c0283fa931e5d1d",
   "ts": 1796961570,
   "source": "facebook",
