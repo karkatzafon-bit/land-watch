@@ -1,5 +1,19 @@
 [
  {
+  "id": "6cacff3eaac9b132",
+  "ts": 1797895239,
+  "source": "web",
+  "kind": "listing",
+  "title": "ענף הבנייה - כל הכתבות והמידע הקשורים לענף הבנייה - עמוד 10 - ביזפורטל",
+  "link": "https://www.bizportal.co.il/list/tags/36119/page-10",
+  "price": null,
+  "size_dunam": null,
+  "land_type": "unknown",
+  "urgent": false,
+  "passed": false,
+  "reason": "מחוץ לאזורים"
+ },
+ {
   "id": "747b0adb515f0ef8",
   "ts": 1797789705,
   "source": "yad2",
