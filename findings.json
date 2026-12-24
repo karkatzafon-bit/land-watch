@@ -1,5 +1,19 @@
 [
  {
+  "id": "4ceef5c640230d1a",
+  "ts": 1798095809,
+  "source": "rmi",
+  "kind": "listing",
+  "title": "שיווק קרקע בפטור ממכרז בפארק התעשייה גליל סמארט על שם אריאל שרון",
+  "link": "https://www.gov.il/he/departments/news/allocation-park-ariel-sharon",
+  "price": null,
+  "size_dunam": null,
+  "land_type": "unknown",
+  "urgent": false,
+  "passed": false,
+  "reason": "מחוץ לאזורים"
+ },
+ {
   "id": "6cacff3eaac9b132",
   "ts": 1797895239,
   "source": "web",
