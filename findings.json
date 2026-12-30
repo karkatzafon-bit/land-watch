@@ -1,5 +1,33 @@
 [
  {
+  "id": "b8a2809b2959d445",
+  "ts": 1798607528,
+  "source": "web",
+  "kind": "listing",
+  "title": "הסרטן  בגליל  ים בהרצליה: בחלק מהמגרשים נמצאו בעבר חריגות בקרקע - Ynet",
+  "link": "https://www.ynet.co.il/health/article/b1i0ydwg7g",
+  "price": null,
+  "size_dunam": null,
+  "land_type": "unknown",
+  "urgent": false,
+  "passed": false,
+  "reason": "מחוץ לאזורים"
+ },
+ {
+  "id": "18986c66c6339053",
+  "ts": 1798607528,
+  "source": "web",
+  "kind": "listing",
+  "title": "איך קרקע בהרצליה עם זכויות ל-200 מ\"ר מסחר קיבלה הצעה של 19 מיליון שקל - פי שבעה מהשומה?",
+  "link": "https://www.bizportal.co.il/realestates/news/article/20055682",
+  "price": 19000000.0,
+  "size_dunam": 0.2,
+  "land_type": "unknown",
+  "urgent": false,
+  "passed": false,
+  "reason": "מחוץ לאזורים"
+ },
+ {
   "id": "d6d57b65aaf17caf",
   "ts": 1798568624,
   "source": "yad2",
